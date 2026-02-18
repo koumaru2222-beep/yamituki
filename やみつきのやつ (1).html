@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヤミツキ鯖</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #2c2f33;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background-color: #23272a;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        h1 {
+            text-align: center;
+            color: #7289da;
+            margin-bottom: 25px;
+        }
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 12px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #4f545c;
+            color: white;
+            font-weight: bold;
+        }
+        .tab-btn.active {
+            background-color: #7289da;
+        }
+        .content {
+            display: none;
+            background-color: #2f3136;
+            padding: 20px;
+            border-radius: 8px;
+            white-space: pre-wrap;
+        }
+        .content.active {
+            display: block;
+        }
+        .staff-category {
+            color: #99aab5;
+            font-weight: bold;
+            margin-top: 15px;
+            border-bottom: 1px solid #4f545c;
+        }
+        .staff-names {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>ヤミツキ鯖</h1>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('info')">サーバー紹介</button>
+        <button class="tab-btn" onclick="showTab('staff')">運営紹介</button>
+    </div>
+
+    <div id="info" class="content active">
+# 【ヤミツキ鯖宣伝】
+
+いつも楽しくお喋りしてくださりありがとうございます！
+宣伝させていただく鯖の主、ねぶきです！
+
+ここの鯖は僕が「ただ皆と遊びたいな！仲良くしたいな！」「皆が落ち着ける場所にしたいな！」と、ちょっとした想いで作った鯖でございます！
+
+# 【鯖説明】
+　・一部の鯖主(1人)、鯖民ズがたまに暴れています。
+　・名前の通り、ヤミツキになっちゃえ〜！(ごめんなさい)
+　・↑眠たいので許してください。
+　・鯖主が好きなものを詰め込んでいるので、ほぼゲーム関連です
+　・勉強スペースも作っています！(ロール必須)
+　・VCに入るのは自己責任です
+　・多分もうありません！入ったら分かります！！！！！
+    </div>
+
+    <div id="staff" class="content">
+        <div class="staff-category">管理人さん</div>
+        <div class="staff-names">みの / おがね / ゆえきち</div>
+
+        <div class="staff-category">書記</div>
+        <div class="staff-names">てるね</div>
+
+        <div class="staff-category">病憑の助手</div>
+        <div class="staff-names">みこと / かむい / ひまじん / セイ</div>
+    </div>
+</div>
+
+<script>
+    function showTab(tabId) {
+        document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById(tabId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
